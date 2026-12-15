@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+</head>
+<body>
+
+<form id="signup-form" class="form form--wide">
+
+    <label for="email">Email</label>
+
+    <input type="email"
+           id="email"
+           name="email"
+           class="form-control mb-3">
+
+    <input type="password"
+           name="pwd"
+           data-testid="password-input"
+           class="form-control mb-3">
+
+    <button type="submit"
+            class="btn btn-primary btn-lg"
+            data-testid="signup-btn">
+        Create account
+    </button>
+
+    <span class="msg msg--error" role="alert">
+        Password must be at least 8 characters
+    </span>
+
+</form>
+
+</body>
+</html>
